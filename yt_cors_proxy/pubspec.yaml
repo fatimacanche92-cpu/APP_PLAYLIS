@@ -1,0 +1,17 @@
+name: yt_cors_proxy
+description: A simple CORS proxy for YouTube thumbnails.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.3 <4.0.0'
+
+dependencies:
+  http: ^1.2.1
+  shelf: ^1.4.1
+  shelf_cors_headers: ^0.1.5
+  shelf_router: ^1.1.4
+
+dev_dependencies:
+  test: ^1.25.2
